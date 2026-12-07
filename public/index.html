@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SuaraRuang – Find Your Perfect Space</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>SuaraRuang</h1>
+    <p>Temukan tempat yang tepat untuk belajar, bekerja, dan bersantai berdasarkan kenyamanan suasananya.</p>
+    <form id="form-cari" class="cari">
+      <input id="q" placeholder="Cari nama tempat atau lokasi">
+      <select id="aktivitas"><option value="">Semua aktivitas</option><option>belajar</option><option>bekerja</option><option>membaca</option><option>diskusi</option><option>bersantai</option></select>
+      <select id="kebisingan"><option value="">Semua kebisingan</option><option>tenang</option><option>sedang</option><option>bising</option></select>
+      <button>Cari tempat</button>
+    </form>
+  </header>
+  <main>
+    <section><h2>Tempat tersedia</h2>
+      <p id="status" role="status" aria-live="polite">Memuat data…</p>
+      <div id="katalog" class="grid"></div></section>
+    <section id="detail" hidden></section>
+    <section><h2>Ruang edukasi</h2><div id="artikel" class="grid"></div></section>
+  </main>
+</body>
+</html>
